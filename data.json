@@ -1,0 +1,64 @@
+{
+  "projects": [
+    {
+      "id": "casa-falcone",
+      "title": "Casa Falcone — Cardápio Digital",
+      "desc": "Sistema completo de cardápio digital para restaurante, com painel administrativo próprio para a dona do negócio gerenciar tudo sem depender de ninguém.",
+      "features": [
+        "Painel admin com login seguro (hash de senha)",
+        "QR Code gerado automaticamente para as mesas",
+        "Marcação de pratos em destaque e indisponíveis"
+      ],
+      "tags": ["Python", "Flask", "SQLite", "HTML/CSS"],
+      "demo": "",
+      "repo": "https://github.com/RafaelPorto10/casa-falcone"
+    },
+    {
+      "id": "bi-vendas",
+      "title": "BI Vendas — Painel Comercial",
+      "desc": "Dashboard de Business Intelligence que transforma uma planilha de vendas em uma API e em gráficos interativos de KPIs comerciais.",
+      "features": [
+        "API própria em Flask servindo os dados em JSON",
+        "KPIs: receita total, itens vendidos, ticket médio",
+        "Gráficos de receita por produto e por localidade"
+      ],
+      "tags": ["Python", "Flask", "Pandas", "Chart.js"],
+      "images": ["assets/bi-vendas-home.jpg"],
+      "demo": "",
+      "repo": "https://github.com/RafaelPorto10/bi-vendas"
+    },
+    {
+      "id": "crehub",
+      "title": "CreHub — Diagnóstico Inteligente",
+      "desc": "Desafio técnico para vaga de programador: uma aplicação de diagnóstico de marketing com pontuação dinâmica e visual de produto real.",
+      "features": [
+        "Score de oportunidade calculado em tempo real (0–100)",
+        "UI dark com design system próprio (Syne + Inter)",
+        "Totalmente responsivo e acessível (foco visível, reduced motion)"
+      ],
+      "tags": ["React", "TypeScript", "Vite"],
+      "images": ["assets/crehub-home.jpg"],
+      "demo": "",
+      "repo": "https://github.com/RafaelPorto10/crehub-challenge"
+    },
+    {
+      "id": "hemovida",
+      "title": "HemoVida — Doadores de Sangue",
+      "desc": "Sistema web para gerenciar cadastro de doadores de sangue, com login, cadastro completo e consulta filtrada por cidade e tipo sanguíneo.",
+      "features": [
+        "Login de acesso restrito para a equipe",
+        "Cadastro com tipo sanguíneo, cidade e última doação",
+        "Consulta com filtro por nome, cidade e tipo sanguíneo"
+      ],
+      "tags": ["Python", "Flask", "JSON"],
+      "images": ["assets/hemovida-home.jpg"],
+      "demo": "",
+      "repo": "https://github.com/RafaelPorto10/hemovida"
+    }
+  ],
+  "certs": [
+    { "id": "c1", "title": "Lógica de Programação & Web", "subtitle": "HTML, CSS, Python e JavaScript — Curso em vídeo, 2024", "image": null },
+    { "id": "c2", "title": "Infraestrutura de Redes", "subtitle": "TCP/IP e Troubleshooting de rede — Udemy", "image": null },
+    { "id": "c3", "title": "Python", "subtitle": "Santander", "image": null }
+  ]
+}
